@@ -1,0 +1,646 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Coditecture Survey Reminder for WooCommerce 1.4.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 19:01+0100\n"
+"PO-Revision-Date: 2026-11-28 19:01+0100\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: wc-survey-reminder.php:139 wc-survey-reminder.php:140
+msgid "Survey Reminder"
+msgstr "Survey Reminder"
+
+#: wc-survey-reminder.php:152 wc-survey-reminder.php:153
+#: wc-survey-reminder.php:294 wc-survey-reminder.php:1170
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: wc-survey-reminder.php:160 wc-survey-reminder.php:161
+#: wc-survey-reminder.php:1101
+msgid "Customer feedback"
+msgstr "Kundenfeedback"
+
+#: wc-survey-reminder.php:179
+msgid "Timing and email template"
+msgstr "Versandzeitpunkt und E-Mail-Vorlage"
+
+#: wc-survey-reminder.php:186
+msgid "Delay after order completion"
+msgstr "Verzögerung nach Bestellabschluss"
+
+#: wc-survey-reminder.php:194
+msgid "Email subject"
+msgstr "E-Mail-Betreff"
+
+#: wc-survey-reminder.php:202
+msgid "Email heading"
+msgstr "E-Mail-Überschrift"
+
+#: wc-survey-reminder.php:210
+msgid "Email content"
+msgstr "E-Mail-Inhalt"
+
+#: wc-survey-reminder.php:217 wc-survey-reminder.php:311
+msgid "Store name"
+msgstr "Shopname"
+
+#: wc-survey-reminder.php:218 wc-survey-reminder.php:308
+msgid "Sender name"
+msgstr "Absendername"
+
+#: wc-survey-reminder.php:219 wc-survey-reminder.php:309
+msgid "Sender email address"
+msgstr "Absender-E-Mail-Adresse"
+
+#: wc-survey-reminder.php:220
+msgid "Legal notice in email footer"
+msgstr "Impressum im E-Mail-Footer"
+
+#: wc-survey-reminder.php:234
+msgid "Survey questions and answer types"
+msgstr "Umfragefragen und Antworttypen"
+
+#: wc-survey-reminder.php:241 wc-survey-reminder.php:325
+msgid "Logo"
+msgstr "Logo"
+
+#: wc-survey-reminder.php:242
+msgid "Background color"
+msgstr "Hintergrundfarbe"
+
+#: wc-survey-reminder.php:243
+msgid "Text color"
+msgstr "Textfarbe"
+
+#: wc-survey-reminder.php:244
+msgid "Accent color"
+msgstr "Akzentfarbe"
+
+#: wc-survey-reminder.php:295
+msgid "Manage sending, email design, and survey settings in one place."
+msgstr "Versand, E-Mail-Design und Umfrage an einem Ort verwalten."
+
+#: wc-survey-reminder.php:301
+msgid "Send timing"
+msgstr "Versandzeitpunkt"
+
+#: wc-survey-reminder.php:302
+msgid "The countdown starts when an order is completed."
+msgstr "Der Countdown startet, sobald eine Bestellung abgeschlossen ist."
+
+#: wc-survey-reminder.php:303
+msgid "Delay"
+msgstr "Verzögerung"
+
+#: wc-survey-reminder.php:303
+msgid "days after order completion"
+msgstr "Tage nach Bestellabschluss"
+
+#: wc-survey-reminder.php:306
+msgid "Sender & legal notice"
+msgstr "Absender & Impressum"
+
+#: wc-survey-reminder.php:307
+msgid "These details appear in every feedback email."
+msgstr "Diese Angaben erscheinen in jeder Feedbackmail."
+
+#: wc-survey-reminder.php:310
+msgid "Legal notice in footer"
+msgstr "Impressum im Footer"
+
+#: wc-survey-reminder.php:314
+msgid "Email template"
+msgstr "E-Mail-Vorlage"
+
+#: wc-survey-reminder.php:315
+msgid "Customize the subject, heading, and content of your message."
+msgstr "Gestalte Betreff, Überschrift und Inhalt deiner Nachricht."
+
+#: wc-survey-reminder.php:317
+msgid "Subject"
+msgstr "Betreff"
+
+#: wc-survey-reminder.php:318
+msgid "Heading"
+msgstr "Überschrift"
+
+#: wc-survey-reminder.php:319
+msgid "Email content (HTML allowed)"
+msgstr "E-Mail-Inhalt (HTML erlaubt)"
+
+#: wc-survey-reminder.php:319
+msgid "Placeholders: {store_name}, {customer_name}, {order_number}, {feedback_url}, {unsubscribe_url}."
+msgstr "Platzhalter: {store_name}, {customer_name}, {order_number}, {feedback_url}, {unsubscribe_url}."
+
+#: wc-survey-reminder.php:323
+msgid "Visual design"
+msgstr "Visuelles Design"
+
+#: wc-survey-reminder.php:324
+msgid "Email logo and color palette."
+msgstr "Logo und Farbwelt deiner E-Mail."
+
+#: wc-survey-reminder.php:327
+msgid "Background"
+msgstr "Hintergrund"
+
+#: wc-survey-reminder.php:327
+msgid "Text"
+msgstr "Text"
+
+#: wc-survey-reminder.php:327
+msgid "Accent"
+msgstr "Akzent"
+
+#: wc-survey-reminder.php:333
+msgid "Feedback survey"
+msgstr "Feedback-Umfrage"
+
+#: wc-survey-reminder.php:334
+msgid "Sort questions by drag and drop or use the arrow buttons."
+msgstr "Fragen per Drag-and-drop sortieren oder über die Pfeile verschieben."
+
+#: wc-survey-reminder.php:338
+msgid "Save changes"
+msgstr "Änderungen speichern"
+
+#: wc-survey-reminder.php:340
+msgid "Email preview:"
+msgstr "E-Mail-Vorschau:"
+
+#: wc-survey-reminder.php:348
+msgid "Test email sent."
+msgstr "Testmail wurde versendet."
+
+#: wc-survey-reminder.php:348
+msgid "The test email could not be sent."
+msgstr "Testmail konnte nicht versendet werden."
+
+#: wc-survey-reminder.php:353
+msgid "Send test email to my account"
+msgstr "Testmail an mein Benutzerkonto senden"
+
+#: wc-survey-reminder.php:366
+msgid "days"
+msgstr "Tage"
+
+#: wc-survey-reminder.php:406
+msgid "Displayed in small type in the email footer. HTML is filtered."
+msgstr "Wird im E-Mail-Footer in kleiner Schrift ausgegeben. HTML wird gefiltert."
+
+#: wc-survey-reminder.php:422
+msgid "Add question"
+msgstr "Frage hinzufügen"
+
+#: wc-survey-reminder.php:423
+msgid "Likert questions need at least two answer options, one per line. Text questions show a text field."
+msgstr "Likert-Fragen benötigen mindestens zwei Antwortoptionen, jeweils eine pro Zeile. Freitextfragen zeigen ein Textfeld."
+
+#: wc-survey-reminder.php:432 wc-survey-reminder.php:516
+msgid "Drag to reorder"
+msgstr "Zum Sortieren ziehen"
+
+#: wc-survey-reminder.php:434 wc-survey-reminder.php:517
+msgid "Question"
+msgstr "Frage"
+
+#: wc-survey-reminder.php:435 wc-survey-reminder.php:520
+msgid "Answer type"
+msgstr "Antworttyp"
+
+#: wc-survey-reminder.php:435 wc-survey-reminder.php:518
+msgid "Likert scale"
+msgstr "Likert-Skala"
+
+#: wc-survey-reminder.php:435 wc-survey-reminder.php:519
+msgid "Free-text field"
+msgstr "Freitextfeld"
+
+#: wc-survey-reminder.php:436 wc-survey-reminder.php:521
+msgid "Answer options (one per line)"
+msgstr "Antwortmöglichkeiten (jeweils eine pro Zeile)"
+
+#: wc-survey-reminder.php:437 wc-survey-reminder.php:522
+msgid "Move question up"
+msgstr "Frage nach oben verschieben"
+
+#: wc-survey-reminder.php:437 wc-survey-reminder.php:523
+msgid "Move question down"
+msgstr "Frage nach unten verschieben"
+
+#: wc-survey-reminder.php:437 wc-survey-reminder.php:524
+msgid "Remove question"
+msgstr "Frage entfernen"
+
+#: wc-survey-reminder.php:489 wc-survey-reminder.php:525
+msgid "Choose logo"
+msgstr "Logo auswählen"
+
+#: wc-survey-reminder.php:526
+msgid "Use this logo"
+msgstr "Logo übernehmen"
+
+#: wc-survey-reminder.php:625 wc-survey-reminder.php:1115
+#: pro/survey-reminder-pro.php:273
+msgid "You are not allowed to do this."
+msgstr "Du bist nicht berechtigt, diese Aktion auszuführen."
+
+#: wc-survey-reminder.php:683 wc-survey-reminder.php:720
+msgid "I agree to receive one email asking me to provide feedback about my order."
+msgstr "Ich möchte eine E-Mail mit der Bitte um Feedback zu meiner Bestellung erhalten."
+
+#: wc-survey-reminder.php:803
+msgid "there"
+msgstr "dort"
+
+#: wc-survey-reminder.php:889 wc-survey-reminder.php:894
+msgid "This unsubscribe link is invalid."
+msgstr "Unsubscribe link is invalid."
+
+#: wc-survey-reminder.php:901 wc-survey-reminder.php:902
+msgid "Unsubscribe"
+msgstr "Abmelden"
+
+#: wc-survey-reminder.php:902
+msgid "Confirm that you want to stop feedback reminders for this order."
+msgstr "Bestätige, dass Du keine Feedback-Erinnerungen für diese Bestellung mehr erhalten möchtest."
+
+#: wc-survey-reminder.php:905
+msgid "Confirm unsubscribe"
+msgstr "Abmeldung bestätigen"
+
+#: wc-survey-reminder.php:918
+msgid "You will not receive a feedback reminder for this order."
+msgstr "Du erhältst keine Feedback-Erinnerung zu dieser Bestellung."
+
+#: wc-survey-reminder.php:918
+msgid "Unsubscribed"
+msgstr "Abmeldung bestätigt"
+
+#: wc-survey-reminder.php:931
+msgid "This feedback link is invalid."
+msgstr "Dieser Feedbacklink ist ungültig."
+
+#: wc-survey-reminder.php:944
+msgid "This feedback link is invalid or has already been used."
+msgstr "Dieser Feedbacklink ist ungültig oder wurde bereits verwendet."
+
+#: wc-survey-reminder.php:973
+msgid "Please select a valid answer for every scale question."
+msgstr "Bitte beantworten Sie alle Skalenfragen mit einer gültigen Auswahl."
+
+#: wc-survey-reminder.php:1000
+msgid "Please answer at least one question."
+msgstr "Bitte beantworten Sie mindestens eine Frage."
+
+#: wc-survey-reminder.php:1020
+msgid "Your feedback could not be saved. Please contact us."
+msgstr "Ihr Feedback konnte nicht gespeichert werden. Bitte wenden Sie sich an uns."
+
+#: wc-survey-reminder.php:1035
+msgid "Thank you for your feedback!"
+msgstr "Vielen Dank für Dein Feedback!"
+
+#: wc-survey-reminder.php:1035
+msgid "Thank you"
+msgstr "Vielen Dank"
+
+#: wc-survey-reminder.php:1049
+msgid "Your feedback"
+msgstr "Dein Feedback"
+
+#: wc-survey-reminder.php:1051
+msgid "Your feedback helps us improve"
+msgstr "Dein Feedback hilft uns weiter"
+
+#. translators: %s: customer first name; {store_name}: configured store name.
+#: wc-survey-reminder.php:1055
+#, php-format
+msgid "Hello %s, thank you for shopping with {store_name}."
+msgstr "Hallo %s, vielen Dank für Deinen Einkauf bei {store_name}."
+
+#: wc-survey-reminder.php:1055
+msgid "John Doe"
+msgstr "Max Mustermann"
+
+#: wc-survey-reminder.php:1067
+msgid "Submit feedback"
+msgstr "Feedback absenden"
+
+#: wc-survey-reminder.php:1102
+msgid "Export feedback as CSV"
+msgstr "Feedback als CSV exportieren"
+
+#: wc-survey-reminder.php:1103
+msgid "Received"
+msgstr "Eingegangen"
+
+#: wc-survey-reminder.php:1103 pro/survey-reminder-pro.php:238
+msgid "Order"
+msgstr "Bestellung"
+
+#: wc-survey-reminder.php:1103
+msgid "Customer"
+msgstr "Kunde"
+
+#: wc-survey-reminder.php:1103
+msgid "Answers"
+msgstr "Antworten"
+
+#: wc-survey-reminder.php:1104
+msgid "No feedback received yet."
+msgstr "Noch kein Feedback eingegangen."
+
+#: wc-survey-reminder.php:1107 pro/survey-reminder-pro.php:263
+msgid "Previous"
+msgstr "Zurück"
+
+#: wc-survey-reminder.php:1107 pro/survey-reminder-pro.php:263
+msgid "Next"
+msgstr "Weiter"
+
+#: wc-survey-reminder.php:1152 wc-survey-reminder.php:1192
+msgid "Yes"
+msgstr "Ja"
+
+#: wc-survey-reminder.php:1152 wc-survey-reminder.php:1192
+msgid "No"
+msgstr "Nein"
+
+#: wc-survey-reminder.php:1180
+msgid "How was your purchase from {store_name}?"
+msgstr "Wie gefällt Dir Dein Einkauf bei {store_name}?"
+
+#: wc-survey-reminder.php:1181
+msgid "Your feedback matters to us"
+msgstr "Deine Meinung ist uns wichtig"
+
+#: wc-survey-reminder.php:1182
+msgid "Hello {customer_name},"
+msgstr "Hallo {customer_name},"
+
+#: wc-survey-reminder.php:1182
+msgid "Thank you for your order {order_number} from {store_name}. We would appreciate a few moments of your time to complete our survey."
+msgstr "vielen Dank für Deine Bestellung {order_number} bei {store_name}. Wir würden uns freuen, wenn Du Dir kurz Zeit für unsere Umfrage nimmst."
+
+#: wc-survey-reminder.php:1182
+msgid "Give feedback"
+msgstr "Feedback geben"
+
+#: wc-survey-reminder.php:1182
+msgid "Do not receive further feedback emails for this order"
+msgstr "Keine weiteren Feedback-E-Mails zu dieser Bestellung erhalten"
+
+#: wc-survey-reminder.php:1191
+msgid "How do you like the product you purchased?"
+msgstr "Wie gefällt Dir das von Dir gekaufte Produkt?"
+
+#: wc-survey-reminder.php:1191
+msgid "1 - dislike it very much"
+msgstr "1 - gefällt mir gar nicht"
+
+#: wc-survey-reminder.php:1191
+msgid "5 - like it very much"
+msgstr "5 - gefällt mir sehr"
+
+#: wc-survey-reminder.php:1192
+msgid "Would you recommend the product?"
+msgstr "Würdest Du das Produkt weiterempfehlen?"
+
+#: wc-survey-reminder.php:1193
+msgid "How easy was it to order from {store_name}?"
+msgstr "Wie einfach war die Bestellung bei {store_name}?"
+
+#: wc-survey-reminder.php:1193
+msgid "1 - very difficult"
+msgstr "1 - sehr schwierig"
+
+#: wc-survey-reminder.php:1193
+msgid "5 - very easy"
+msgstr "5 - sehr einfach"
+
+#: wc-survey-reminder.php:1194
+msgid "What other feedback would you like to share with us today?"
+msgstr "Welches Feedback möchtest Du uns noch heute geben?"
+
+#: wc-survey-reminder.php:1232
+msgid "Survey Reminder for WooCommerce requires WooCommerce to be active."
+msgstr "Survey Reminder for WooCommerce benötigt ein aktives WooCommerce."
+
+#: pro/survey-reminder-pro.php:80
+msgid "Survey Reminder Pro requires Survey Reminder for WooCommerce to be active."
+msgstr "Survey Reminder Pro benötigt Survey Reminder for WooCommerce."
+
+#: pro/survey-reminder-pro.php:88 pro/survey-reminder-pro.php:179
+#: pro/survey-reminder-pro.php:188
+msgid "Survey Reminder Pro"
+msgstr "Survey Reminder Pro"
+
+#: pro/survey-reminder-pro.php:89
+msgid "Pro"
+msgstr "Pro"
+
+#: pro/survey-reminder-pro.php:96 pro/survey-reminder-pro.php:97
+#: pro/survey-reminder-pro.php:370 pro/survey-reminder-pro.php:383
+msgid "Feedback Dashboard"
+msgstr "Feedback-Dashboard"
+
+#: pro/survey-reminder-pro.php:104 pro/survey-reminder-pro.php:105
+#: pro/survey-reminder-pro.php:209 pro/survey-reminder-pro.php:222
+msgid "Consent audit"
+msgstr "Einwilligungsprotokoll"
+
+#: pro/survey-reminder-pro.php:139
+msgid "Feedback reward coupon"
+msgstr "Feedback-Gutschein"
+
+#: pro/survey-reminder-pro.php:140
+msgid "Coupon reward"
+msgstr "Gutscheinbelohnung"
+
+#: pro/survey-reminder-pro.php:141
+msgid "Discount type"
+msgstr "Rabattart"
+
+#: pro/survey-reminder-pro.php:142
+msgid "Discount amount"
+msgstr "Rabattbetrag"
+
+#: pro/survey-reminder-pro.php:143
+msgid "Validity after issue"
+msgstr "Gültigkeit ab Ausstellung"
+
+#: pro/survey-reminder-pro.php:148
+msgid "Configure a personal single-use coupon to thank customers after they submit feedback."
+msgstr "Richte einen persönlichen Einmalgutschein als Dankeschön für abgegebenes Feedback ein."
+
+#: pro/survey-reminder-pro.php:180
+msgid "Unlock coupon rewards with a Survey Reminder Pro plan."
+msgstr "Schalte Gutscheine mit einem Survey Reminder Pro Tarif frei."
+
+#: pro/survey-reminder-pro.php:181 pro/survey-reminder-pro.php:211
+#: pro/survey-reminder-pro.php:372
+msgid "View plans"
+msgstr "Tarife ansehen"
+
+#: pro/survey-reminder-pro.php:189
+msgid "Open feedback dashboard"
+msgstr "Dashboard öffnen"
+
+#: pro/survey-reminder-pro.php:190
+msgid "View consent audit"
+msgstr "Einwilligungsprotokoll anzeigen"
+
+#: pro/survey-reminder-pro.php:194
+msgid "Save Pro settings"
+msgstr "Pro-Einstellungen speichern"
+
+#: pro/survey-reminder-pro.php:210 pro/survey-reminder-pro.php:277
+msgid "Consent audit export and print are Pro features."
+msgstr "Export und Druck des Einwilligungsprotokolls sind Pro-Funktionen."
+
+#: pro/survey-reminder-pro.php:227
+msgid "Export CSV"
+msgstr "CSV exportieren"
+
+#: pro/survey-reminder-pro.php:229
+msgid "Print"
+msgstr "Drucken"
+
+#: pro/survey-reminder-pro.php:232
+msgid "No consent audit events found."
+msgstr "Keine Einwilligungsereignisse gefunden."
+
+#: pro/survey-reminder-pro.php:237
+msgid "Consent ID"
+msgstr "Einwilligungs-ID"
+
+#: pro/survey-reminder-pro.php:239
+msgid "Timestamp (UTC)"
+msgstr "Zeitstempel (UTC)"
+
+#: pro/survey-reminder-pro.php:240
+msgid "Status"
+msgstr "Status"
+
+#: pro/survey-reminder-pro.php:241
+msgid "Purpose"
+msgstr "Zweck"
+
+#: pro/survey-reminder-pro.php:242
+msgid "Scope"
+msgstr "Umfang"
+
+#: pro/survey-reminder-pro.php:243
+msgid "Text version"
+msgstr "Textversion"
+
+#: pro/survey-reminder-pro.php:244
+msgid "Technical trigger"
+msgstr "Technischer Auslöser"
+
+#: pro/survey-reminder-pro.php:371
+msgid "Unlock feedback charts with a Survey Reminder Pro plan."
+msgstr "Schalte Feedback-Diagramme mit einem Survey Reminder Pro Tarif frei."
+
+#: pro/survey-reminder-pro.php:385
+msgid "Total feedback"
+msgstr "Feedbacks insgesamt"
+
+#: pro/survey-reminder-pro.php:386
+msgid "Coupons issued"
+msgstr "Ausgestellte Gutscheine"
+
+#: pro/survey-reminder-pro.php:389
+msgid "No feedback responses yet."
+msgstr "Noch keine Feedbacks eingegangen."
+
+#: pro/survey-reminder-pro.php:392
+msgid "Chart type"
+msgstr "Diagrammtyp"
+
+#: pro/survey-reminder-pro.php:393
+msgid "Bar chart"
+msgstr "Balkendiagramm"
+
+#: pro/survey-reminder-pro.php:394
+msgid "Pie chart"
+msgstr "Tortendiagramm"
+
+#. translators: %s is the formatted number of feedback responses.
+#: pro/survey-reminder-pro.php:402
+#, php-format
+msgid "%s response"
+msgid_plural "%s responses"
+msgstr[0] "%s Antwort"
+msgstr[1] "%s Antworten"
+
+#: pro/survey-reminder-pro.php:411
+msgid "Written feedback"
+msgstr "Freitextantworten"
+
+#: pro/survey-reminder-pro.php:420
+msgid "No written responses yet."
+msgstr "Noch keine Freitextantworten vorhanden."
+
+#: pro/survey-reminder-pro.php:544
+msgid "Other responses"
+msgstr "Weitere Antworten"
+
+#: pro/survey-reminder-pro.php:621 pro/survey-reminder-pro.php:683
+msgid "No answers for this question yet."
+msgstr "Diese Frage wurde noch nicht beantwortet."
+
+#: pro/survey-reminder-pro.php:667
+msgid "Stacked horizontal chart of feedback answers"
+msgstr "Gestapeltes horizontales Feedback-Diagramm"
+
+#: pro/survey-reminder-pro.php:670 pro/survey-reminder-pro.php:675
+msgid "Average"
+msgstr "Durchschnitt"
+
+#: pro/survey-reminder-pro.php:670 pro/survey-reminder-pro.php:675
+msgid "Median"
+msgstr "Median"
+
+#: pro/survey-reminder-pro.php:699
+msgid "Pie chart of feedback answers"
+msgstr "Tortendiagramm der Feedbackantworten"
+
+#: pro/survey-reminder-pro.php:749
+msgid "Email a personal coupon after feedback is submitted"
+msgstr "Nach Feedback-Abgabe einen persönlichen Gutschein senden"
+
+#: pro/survey-reminder-pro.php:757
+msgid "Percentage"
+msgstr "Prozentual"
+
+#: pro/survey-reminder-pro.php:758
+msgid "Fixed cart amount"
+msgstr "Fester Warenkorbbetrag"
+
+#. translators: %d is the number of months before the coupon expires.
+#: pro/survey-reminder-pro.php:774
+#, php-format
+msgid "%d month"
+msgid_plural "%d months"
+msgstr[0] "%d Monat"
+msgstr[1] "%d Monate"
+
+#. translators: 1: personal coupon code, 2: discount amount, 3: coupon expiry date.
+#: pro/survey-reminder-pro.php:834
+#, php-format
+msgid "Thank you for your feedback! As a thank you, use your personal coupon code %1$s on your next purchase. Your discount is %2$s off the entire cart. Valid until %3$s."
+msgstr "Vielen Dank für Dein Feedback! Als Dankeschön erhältst Du den persönlichen Gutscheincode %1$s für Deinen nächsten Einkauf. Dein Rabatt beträgt %2$s auf den gesamten Warenkorb. Gültig bis %3$s."
+
+#. translators: %s is the store name.
+#: pro/survey-reminder-pro.php:844
+#, php-format
+msgid "Your thank-you coupon from %s"
+msgstr "Dein Dankeschön-Gutschein von %s"
